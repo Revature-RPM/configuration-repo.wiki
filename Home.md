@@ -1,1 +1,1 @@
-Welcome to the configuration-repo!
+Welcome to the configuration-repo wiki!
